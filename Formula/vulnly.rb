@@ -7,8 +7,8 @@ class Vulnly < Formula
 
   desc "Offline, self-contained HTML vulnerability reports from scanner output"
   homepage "https://github.com/fullstackspectrum/Vulnly"
-  url "https://files.pythonhosted.org/packages/74/ad/ce059331f2e735f1527522631ceac717b6bdbdc160b03c26f8c79be0096c/vulnly-1.3.1.tar.gz"
-  sha256 "b55948a4aa6736a5289b884e557065d5c229c2ae1485de1f1f2bbd244a8e93f7"
+  url "https://files.pythonhosted.org/packages/fd/58/ff1767fa7af9f60bfa2eb67499f98aedb56f2f5fe19436d6094b6f2acbae/vulnly-1.4.0.tar.gz"
+  sha256 "2aabde0d25136f0cc92e2a70b5bcd818b1f71216538e79b7f6e58f52b539034c"
   license "Apache-2.0"
 
   depends_on "python@3.13"
